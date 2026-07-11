@@ -1,0 +1,22 @@
+.dog_1 {
+    font-family: arial;
+    text-align: center;
+    background-color: gray;
+    color: darkslateblue;
+}
+.sub_1 {
+    font-family: Tahoma;
+    size: 10pt;
+}
+body {
+    background: #ffffcc;
+    
+}
+.dog_list {
+    font-family: Verdana;
+    font-weight: bold;
+}
+.dog_img {
+    font-family: Arial;
+    font-size: -1;
+}
